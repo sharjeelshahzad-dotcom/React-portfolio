@@ -7,7 +7,7 @@ const projects = [
     desc: "A pixel-perfect frontend clone of the Amazon homepage, demonstrating strong structural design, layout techniques, and modern UI practices.",
     tech: ["HTML5", "CSS3"],
     github: "https://github.com/sharjeelshahzad-dotcom/Amazon/tree/main/Amazon",
-    demo: "https://deluxe-dolphin-7ba294.netlify.app/"
+    demo: "https://gleeful-capybara-b4ce21.netlify.app/"
   },
   {
     icon: "fab fa-google",

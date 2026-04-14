@@ -5,7 +5,7 @@ const Footer = () => {
     <footer>
       <div className="container">
         <p>
-          &copy; 2025 Sharjeel Shahzad — Full Stack Developer. Built with
+          &copy; 2026 Sharjeel Shahzad — Full Stack Developer. Built with
           <i className="fas fa-heart" style={{ color: '#ef4444', margin: '0 4px' }}></i>
           and modern web tools.
         </p>
